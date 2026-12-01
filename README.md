@@ -39,6 +39,6 @@ An excerpt from the server's remote handler, written on the rule that **the clie
 Luau · Roblox Studio · client–server architecture with RemoteEvents · raycasting · TweenService · `default.project.json` for Rojo
 
 ## Development notes
-I designed and wrote these systems. I used AI tools (Claude and Roblox Assistant) during development to prototype ideas, review code and help refactor, and I've kept the comments that explain *why* things work the way they do.
+I built [FPS] VECTOR from scratch, using my own system design for the round loop, movement, viewmodels, animations, shooting and combat. I used AI tools (Claude and Roblox Assistant) to find and fix bugs, and to help create some of the UI effects and the victory-scene VFX, which aren't included in this repo.
 
 — Shreansh Jain ([GitHub](https://github.com/nightmaretethered) · [LinkedIn](https://www.linkedin.com/in/shreansh-jain-2a3726325))
